@@ -1,0 +1,15 @@
+{
+  "currentRelease": "0.72.0",
+  "releases": [
+    {
+      "version": "0.72.0",
+      "updateTo": {
+        "version": "0.72.0",
+        "name": "Howse 0.72.0",
+        "notes": "## What's new\n\n- Howse now bundles Whyve 0.4 and can read connected vaults that use semantic indexes.\n\n## Changes\n\n- When a connected Whyve vault needs a newer version, Howse keeps it listed and reports the current and minimum required versions.\n- This release is available for Apple Silicon and Intel Macs. Windows remains on 0.70.0.\n\n## 새 기능\n\n- Howse에 Whyve 0.4가 포함되어 의미 인덱스를 사용하는 연결 저장소의 기록을 읽을 수 있습니다.\n\n## 변경 사항\n\n- 연결된 Whyve 저장소가 더 높은 버전을 요구하면 출처를 목록에 유지하고 현재 버전과 필요한 최소 버전을 표시합니다.\n- 이번 릴리스는 Apple Silicon과 Intel Mac용입니다. Windows는 0.70.0을 유지합니다.\n",
+        "pub_date": "2026-11-30T06:39:37.837Z",
+        "url": "https://github.com/swimit-io/howse/releases/download/v0.72.0/Howse-0.72.0-mac-x64-a55de51ff539b58f5b98578a02f6689f50973b5f78c739da7533eee8a0943641.zip"
+      }
+    }
+  ]
+}
