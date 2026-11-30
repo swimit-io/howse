@@ -2,6 +2,28 @@
 
 All notable changes to Howse are listed here. Installers and SHA-256 checksums for each version are on [GitHub Releases](https://github.com/swimit-io/howse/releases).
 
+## 0.72.0 — 2026-11-30
+
+### What's new
+
+- Howse now bundles Whyve 0.4 and can read connected vaults that use semantic indexes.
+
+### Changes
+
+- When a connected Whyve vault needs a newer version, Howse keeps it listed and reports the current and minimum required versions.
+- This release is available for Apple Silicon and Intel Macs. Windows remains on 0.70.0.
+
+### 새 기능
+
+- Howse에 Whyve 0.4가 포함되어 의미 인덱스를 사용하는 연결 저장소의 기록을 읽을 수 있습니다.
+
+### 변경 사항
+
+- 연결된 Whyve 저장소가 더 높은 버전을 요구하면 출처를 목록에 유지하고 현재 버전과 필요한 최소 버전을 표시합니다.
+- 이번 릴리스는 Apple Silicon과 Intel Mac용입니다. Windows는 0.70.0을 유지합니다.
+
+[Downloads and checksums / 다운로드 및 체크섬](https://github.com/swimit-io/howse/releases/tag/v0.72.0)
+
 ## 0.71.0 — 2026-11-27
 
 ### What's new
