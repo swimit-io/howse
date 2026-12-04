@@ -28,15 +28,15 @@
 
 **Howse is available for macOS (Apple silicon and Intel) and, as a beta, for Windows x64.** The macOS installers are signed with an Apple Developer ID and notarized by Apple. The Windows installer isn't code-signed yet, so Windows may show a security warning when you run it.
 
-[macOS 0.72.0](https://github.com/swimit-io/howse/releases/tag/v0.72.0) · [Windows x64 beta 0.70.0](https://github.com/swimit-io/howse/releases/tag/v0.70.0) · [Installation guide](https://howse.swimit.io/docs/install/)
+[macOS 0.73.0](https://github.com/swimit-io/howse/releases/tag/v0.73.0) · [Windows x64 beta 0.70.0](https://github.com/swimit-io/howse/releases/tag/v0.70.0) · [Installation guide](https://howse.swimit.io/docs/install/)
 
 Once installed, Howse checks this repository for updates. Compatible UI-only patches apply automatically without restarting. Full app updates, including native-core fixes, take effect after a restart.
 
-## Latest release: 0.72.0 (macOS)
+## Latest release: 0.73.0 (macOS)
 
-- Howse bundles Whyve 0.4 to read connected vaults with semantic indexes and shows the minimum Whyve version when a vault requires a newer one.
+- Howse can update connected Whyve records whose filenames use equivalent Unicode forms. The bundled Whyve runtime also improves semantic-index queries, approval and repair.
 
-[0.72.0 changes and macOS downloads](https://github.com/swimit-io/howse/releases/tag/v0.72.0) · [Changelog](CHANGELOG.md)
+[0.73.0 changes and macOS downloads](https://github.com/swimit-io/howse/releases/tag/v0.73.0) · [Changelog](CHANGELOG.md)
 
 ## What Howse does
 

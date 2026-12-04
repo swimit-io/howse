@@ -2,6 +2,22 @@
 
 All notable changes to Howse are listed here. Installers and SHA-256 checksums for each version are on [GitHub Releases](https://github.com/swimit-io/howse/releases).
 
+## 0.73.0 — 2026-12-04
+
+## Changes
+
+- Howse now recognizes equivalent Unicode forms of filenames when reading or updating records in connected Whyve vaults. This fixes write approvals that could fail for some Korean or accented filenames on macOS.
+- The bundled Whyve runtime includes fixes for semantic-index queries, approval and repair.
+- This release is available for Apple Silicon and Intel Macs. Windows remains on 0.70.0.
+
+## 변경 사항
+
+- 연결된 Whyve 저장소의 기록을 읽거나 수정할 때, 표기는 같지만 유니코드 구성이 다른 파일명도 같은 이름으로 인식합니다. macOS에서 일부 한글이나 악센트 문자가 포함된 기록의 쓰기 승인이 실패하던 문제를 고쳤습니다.
+- 내장 Whyve의 의미 인덱스 조회·승인·복구 동작을 보강했습니다.
+- 이번 릴리스는 Apple Silicon과 Intel Mac용입니다. Windows는 0.70.0을 유지합니다.
+
+[Release and downloads / 릴리스 및 다운로드](https://github.com/swimit-io/howse/releases/tag/v0.73.0)
+
 ## 0.72.0 — 2026-11-30
 
 ### What's new
