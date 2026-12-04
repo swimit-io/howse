@@ -1,0 +1,15 @@
+{
+  "currentRelease": "0.73.0",
+  "releases": [
+    {
+      "version": "0.73.0",
+      "updateTo": {
+        "version": "0.73.0",
+        "name": "Howse 0.73.0",
+        "notes": "## Changes\n\n- Howse now recognizes equivalent Unicode forms of filenames when reading or updating records in connected Whyve vaults. This fixes write approvals that could fail for some Korean or accented filenames on macOS.\n- The bundled Whyve runtime includes fixes for semantic-index queries, approval and repair.\n- This release is available for Apple Silicon and Intel Macs. Windows remains on 0.70.0.\n\n## 변경 사항\n\n- 연결된 Whyve 저장소의 기록을 읽거나 수정할 때, 표기는 같지만 유니코드 구성이 다른 파일명도 같은 이름으로 인식합니다. macOS에서 일부 한글이나 악센트 문자가 포함된 기록의 쓰기 승인이 실패하던 문제를 고쳤습니다.\n- 내장 Whyve의 의미 인덱스 조회·승인·복구 동작을 보강했습니다.\n- 이번 릴리스는 Apple Silicon과 Intel Mac용입니다. Windows는 0.70.0을 유지합니다.\n",
+        "pub_date": "2026-12-04T02:29:28.617Z",
+        "url": "https://github.com/swimit-io/howse/releases/download/v0.73.0/Howse-0.73.0-mac-x64-c0a68ec68221a9a64dc46ea4dd0d71bc140b11e99d5675294c54b6172111e9a6.zip"
+      }
+    }
+  ]
+}
