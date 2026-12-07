@@ -2,6 +2,20 @@
 
 All notable changes to Howse are listed here. Installers and SHA-256 checksums for each version are on [GitHub Releases](https://github.com/swimit-io/howse/releases).
 
+## 0.74.0 — 2026-12-07
+
+## Changes
+
+- Howse leaves out empty collaboration recovery and transition sections when an agent resumes work.
+- This release supports Apple Silicon and Intel Macs. Windows remains on 0.70.0.
+
+## 변경 사항
+
+- 에이전트가 작업을 이어갈 때 복구하거나 이전할 협업 정보가 없으면 해당 입력 섹션을 생략합니다.
+- 이번 릴리스는 Apple Silicon과 Intel Mac용입니다. Windows는 0.70.0을 유지합니다.
+
+[Release and downloads / 릴리스 및 다운로드](https://github.com/swimit-io/howse/releases/tag/v0.74.0)
+
 ## 0.73.0 — 2026-12-04
 
 ## Changes
