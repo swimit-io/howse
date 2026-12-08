@@ -2,6 +2,22 @@
 
 All notable changes to Howse are listed here. Installers and SHA-256 checksums for each version are on [GitHub Releases](https://github.com/swimit-io/howse/releases).
 
+## 0.75.0 — 2026-12-08
+
+## Changes
+
+- When an agent resumes a task, Howse delivers assignments and other inputs that need attention before reference hints. Delegated results are tracked separately, and Howse avoids repeating their full text after delivery.
+- Howse keeps pending inputs visible and fixes cases where agents could not retry a rejected collaboration write.
+- This release supports Apple Silicon and Intel Macs. Windows remains on 0.70.0.
+
+## 변경 사항
+
+- 에이전트가 작업을 이어갈 때 참고용 알림보다 배정된 작업과 처리해야 할 입력을 먼저 전달합니다. 위임 결과는 따로 추적하고, 이미 전달한 본문은 반복해서 보내지 않습니다.
+- 아직 처리해야 할 입력을 계속 표시하고, 거절된 협업 기록을 에이전트가 다시 제출하지 못하던 문제를 고쳤습니다.
+- 이번 릴리스는 Apple Silicon과 Intel Mac용입니다. Windows는 0.70.0을 유지합니다.
+
+[Release and downloads / 릴리스 및 다운로드](https://github.com/swimit-io/howse/releases/tag/v0.75.0)
+
 ## 0.74.0 — 2026-12-07
 
 ## Changes

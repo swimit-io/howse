@@ -28,15 +28,15 @@
 
 **Howse를 macOS(Apple Silicon·Intel)와 Windows x64 베타로 제공합니다.** macOS 설치 파일은 Apple Developer ID로 서명하고 Apple 공증을 받았습니다. Windows 설치 파일은 아직 코드 서명이 없어 실행할 때 Windows 보안 경고가 나타날 수 있습니다.
 
-[macOS 0.74.0](https://github.com/swimit-io/howse/releases/tag/v0.74.0) · [Windows x64 베타 0.70.0](https://github.com/swimit-io/howse/releases/tag/v0.70.0) · [설치 안내](https://howse.swimit.io/ko/docs/install/)
+[macOS 0.75.0](https://github.com/swimit-io/howse/releases/tag/v0.75.0) · [Windows x64 베타 0.70.0](https://github.com/swimit-io/howse/releases/tag/v0.70.0) · [설치 안내](https://howse.swimit.io/ko/docs/install/)
 
 설치한 뒤에는 Howse가 이 저장소에서 업데이트를 확인합니다. core가 같은 UI 전용 패치는 재시작 없이 자동 적용됩니다. native core 수정을 포함한 전체 앱 업데이트는 재시작 후 적용됩니다.
 
-## 최신 릴리스: 0.74.0 (macOS)
+## 최신 릴리스: 0.75.0 (macOS)
 
-- 에이전트가 작업을 이어갈 때 복구하거나 이전할 협업 정보가 없으면 해당 입력 섹션을 생략합니다.
+- 에이전트가 작업을 이어갈 때 처리할 입력을 먼저 전달하고, 이미 전달한 위임 결과의 본문을 반복하지 않습니다.
 
-[0.74.0 변경 사항과 macOS 다운로드](https://github.com/swimit-io/howse/releases/tag/v0.74.0) · [변경 이력](CHANGELOG.md)
+[0.75.0 변경 사항과 macOS 다운로드](https://github.com/swimit-io/howse/releases/tag/v0.75.0) · [변경 이력](CHANGELOG.md)
 
 ## Howse에서 하는 일
 
