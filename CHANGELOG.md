@@ -2,6 +2,22 @@
 
 All notable changes to Howse are listed here. Installers and SHA-256 checksums for each version are on [GitHub Releases](https://github.com/swimit-io/howse/releases).
 
+## 0.76.0 — 2026-12-09
+
+## Changes
+
+- When a delegated run restarts within the same task, Howse keeps waiting for its report and collects it when it arrives. A separate task in the same conversation keeps its own result.
+- Howse retains receipts for collaboration inputs received during a continuous turn.
+- This release is available for Apple Silicon and Intel Macs. Windows remains on 0.70.0.
+
+## 변경 사항
+
+- 같은 작업에서 위임 실행이 다시 시작되면 Howse가 보고를 계속 기다렸다가 도착 시 수집합니다. 같은 대화에서 시작한 별도 작업의 결과는 따로 처리합니다.
+- 한 턴이 이어지는 동안 받은 협업 입력의 수신 기록을 유지합니다.
+- 이번 릴리스는 Apple Silicon과 Intel Mac용입니다. Windows는 0.70.0을 유지합니다.
+
+[Release and downloads / 릴리스 및 다운로드](https://github.com/swimit-io/howse/releases/tag/v0.76.0)
+
 ## 0.75.0 — 2026-12-08
 
 ## Changes

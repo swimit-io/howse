@@ -28,15 +28,15 @@
 
 **Howse is available for macOS (Apple silicon and Intel) and, as a beta, for Windows x64.** The macOS installers are signed with an Apple Developer ID and notarized by Apple. The Windows installer isn't code-signed yet, so Windows may show a security warning when you run it.
 
-[macOS 0.75.0](https://github.com/swimit-io/howse/releases/tag/v0.75.0) · [Windows x64 beta 0.70.0](https://github.com/swimit-io/howse/releases/tag/v0.70.0) · [Installation guide](https://howse.swimit.io/docs/install/)
+[macOS 0.76.0](https://github.com/swimit-io/howse/releases/tag/v0.76.0) · [Windows x64 beta 0.70.0](https://github.com/swimit-io/howse/releases/tag/v0.70.0) · [Installation guide](https://howse.swimit.io/docs/install/)
 
 Once installed, Howse checks this repository for updates. Compatible UI-only patches apply automatically without restarting. Full app updates, including native-core fixes, take effect after a restart.
 
-## Latest release: 0.75.0 (macOS)
+## Latest release: 0.76.0 (macOS)
 
-- When an agent resumes a task, Howse prioritizes pending inputs and avoids repeating delegated results it already delivered.
+- Howse collects the report when a delegated run restarts within the same task and preserves receipts for collaboration inputs received during a continuous turn.
 
-[0.75.0 changes and macOS downloads](https://github.com/swimit-io/howse/releases/tag/v0.75.0) · [Changelog](CHANGELOG.md)
+[0.76.0 changes and macOS downloads](https://github.com/swimit-io/howse/releases/tag/v0.76.0) · [Changelog](CHANGELOG.md)
 
 ## What Howse does
 
