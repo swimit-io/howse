@@ -1,0 +1,18 @@
+{
+  "schema": "howse.ui-asset-ledger/v1",
+  "series": "0.76",
+  "assets": {
+    "assets/App-BDbLsrNM.css": "ac1fd177b9f730a2e8422453b106cf603027ccbc450132e723223d97115a4da5",
+    "assets/App-CJMMpXKE.js": "d01aab47bc7a5cd442f735a83ac4ab63c3609dcef6d43e5102604dd4e9bd4500",
+    "assets/Inter-OFL-CkXC2-KD.txt": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+    "assets/InterVariable-DiVDrmQJ.woff2": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3",
+    "assets/InterVariable-Italic-FCBEiFp6.woff2": "e564f652916db6c139570fefb9524a77c4d48f30c92928de9db19b6b5c7a262a",
+    "assets/RemoteSettings-CcQWvfMz.js": "cd9e1a7423537594a24002f6d8d2d1ebb392a621e5a2342f3fb25160e0002407",
+    "assets/apple-touch-icon-C5WHY-i7.png": "382e254f353a5ce7f5932a519d49abd97c33c3e8fb1e5c80c1e5a0a94d8ce498",
+    "assets/favicon-32-C6Oi3qyc.png": "de0c1ff3c74cd2c8bef17e1ef2ef5eb66d2985952a16211872438edf8c5abe5d",
+    "assets/favicon-BRSY8QR8.svg": "45ce370e2b930b5f7ac325cc2252f75bbfeea69786c3b8ad1597451a46ac3f96",
+    "assets/index-BqUr3aKI.js": "50402c7d036de79b5680300daddd61fdcfdb09cc6db89852ff66a5588229a529",
+    "assets/index-qGi6gqSW.css": "f1bfc30932a7c874ed72f54719c2b366432708f59ce63836f0e944ea41e00a33",
+    "assets/unsavedChanges-C5vjTFFd.js": "5044ab49998d112ea1441bcdb190dcda945c3db3969f0a28e863d19689be332b"
+  }
+}
