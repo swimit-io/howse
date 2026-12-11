@@ -1,0 +1,15 @@
+{
+  "currentRelease": "0.77.0",
+  "releases": [
+    {
+      "version": "0.77.0",
+      "updateTo": {
+        "version": "0.77.0",
+        "name": "Howse 0.77.0",
+        "notes": "## Changes\n\n- When a teammate reports back, Howse resumes only the run waiting for that result. An earlier answer you gave is no longer replayed as a new reply.\n- This release is available for Apple Silicon and Intel Macs. Windows remains on 0.70.0.\n\n## 변경 사항\n\n- 동료가 결과를 보고하면 그 결과를 기다리는 실행만 재개합니다. 이전에 전달한 답변을 새 답변처럼 다시 전달하던 문제를 고쳤습니다.\n- 이번 릴리스는 Apple Silicon과 Intel Mac용입니다. Windows는 0.70.0을 유지합니다.\n",
+        "pub_date": "2026-12-11T18:11:16.916Z",
+        "url": "https://github.com/swimit-io/howse/releases/download/v0.77.0/Howse-0.77.0-mac-arm64-31ba9934f2b55f7282192edb825e5da44a3fcd051e95ee2788c77507a800fc19.zip"
+      }
+    }
+  ]
+}
