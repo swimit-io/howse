@@ -2,6 +2,20 @@
 
 All notable changes to Howse are listed here. Installers and SHA-256 checksums for each version are on [GitHub Releases](https://github.com/swimit-io/howse/releases).
 
+## 0.77.0 — 2026-12-11
+
+## Changes
+
+- When a teammate reports back, Howse resumes only the run waiting for that result. An earlier answer you gave is no longer replayed as a new reply.
+- This release is available for Apple Silicon and Intel Macs. Windows remains on 0.70.0.
+
+## 변경 사항
+
+- 동료가 결과를 보고하면 그 결과를 기다리는 실행만 재개합니다. 이전에 전달한 답변을 새 답변처럼 다시 전달하던 문제를 고쳤습니다.
+- 이번 릴리스는 Apple Silicon과 Intel Mac용입니다. Windows는 0.70.0을 유지합니다.
+
+[Release and downloads / 릴리스 및 다운로드](https://github.com/swimit-io/howse/releases/tag/v0.77.0)
+
 ## 0.76.0 — 2026-12-09
 
 ## Changes
