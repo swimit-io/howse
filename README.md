@@ -28,15 +28,15 @@
 
 **Howse is available for macOS (Apple silicon and Intel) and, as a beta, for Windows x64.** The macOS installers are signed with an Apple Developer ID and notarized by Apple. The Windows installer isn't code-signed yet, so Windows may show a security warning when you run it.
 
-[macOS 0.77.0](https://github.com/swimit-io/howse/releases/tag/v0.77.0) · [Windows x64 beta 0.70.0](https://github.com/swimit-io/howse/releases/tag/v0.70.0) · [Installation guide](https://howse.swimit.io/docs/install/)
+[macOS 0.78.0](https://github.com/swimit-io/howse/releases/tag/v0.78.0) · [Windows x64 beta 0.70.0](https://github.com/swimit-io/howse/releases/tag/v0.70.0) · [Installation guide](https://howse.swimit.io/docs/install/)
 
-Once installed, Howse checks this repository for updates. Compatible UI-only patches apply automatically without restarting. Full app updates, including native-core fixes, take effect after a restart.
+After installing Mac 0.78, use the DMG from GitHub Releases for future updates.
 
-## Latest release: 0.77.0 (macOS)
+## Latest release: 0.78.0 (macOS)
 
-- A teammate’s result resumes only the run waiting for it. Earlier answers are no longer replayed as new replies.
+- A redesigned Mac workspace, guided migration from 0.77, configurable skills and MCP servers, and improved run recovery.
 
-[0.77.0 changes and macOS downloads](https://github.com/swimit-io/howse/releases/tag/v0.77.0) · [Changelog](CHANGELOG.md)
+[0.78.0 changes and macOS downloads](https://github.com/swimit-io/howse/releases/tag/v0.78.0) · [Changelog](CHANGELOG.md)
 
 ## What Howse does
 

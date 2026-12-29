@@ -2,6 +2,34 @@
 
 All notable changes to Howse are listed here. Installers and SHA-256 checksums for each version are on [GitHub Releases](https://github.com/swimit-io/howse/releases).
 
+## 0.78.0 — 2026-12-29
+
+## What's new
+
+- A redesigned Mac app brings projects, channels, threads, work, and saved tasks into a new workspace. On first launch, Howse guides you through moving your 0.77 data and keeps the original data.
+- Import personal skills and MCP servers, edit skill text and MCP arguments, and choose where these tools are available across projects and teammates.
+- With your explicit approval, teammates can post to a channel in another project and hand work off there.
+
+## Changes
+
+- Continue interrupted runs or start them again in a fresh session. Replies and teammate reports stay with the run that needs them, and older thread replies load as you scroll up.
+- Attachment previews, unread counts, and workspace startup are more reliable. The app protects the default workspace folder from accidental disconnection.
+- This release is for Apple Silicon and Intel Macs. Mac 0.77 can receive it through its updater. From older versions, install and open 0.77 before installing 0.78. Install later releases manually from the Mac installer. Remote and mobile access are unavailable in 0.78. Windows x64 beta stays on 0.70.0.
+
+## 새 기능
+
+- 새 Mac 앱에서 프로젝트, 채널, 스레드, 작업, 저장된 작업을 관리할 수 있습니다. 처음 실행하면 0.77 데이터를 옮기는 절차를 안내하고 원본을 보존합니다.
+- 개인 스킬과 MCP 서버를 가져오고, 스킬 원문과 MCP 인자를 편집하고, 프로젝트와 동료별로 사용할 도구를 정할 수 있습니다.
+- 사용자가 명시적으로 승인하면 동료가 다른 프로젝트의 채널에 글을 올리고 그곳으로 일을 전달할 수 있습니다.
+
+## 변경 사항
+
+- 중단된 실행을 이어가거나 새 세션에서 다시 시작할 수 있습니다. 답변과 동료 보고는 필요한 실행에 전달하며, 스크롤을 위로 올리면 이전 답글을 불러옵니다.
+- 첨부 미리보기, 읽지 않은 항목 집계, 작업 공간 시작을 개선했습니다. 기본 작업 폴더가 실수로 연결 해제되지 않도록 보호합니다.
+- 이번 릴리스는 Apple Silicon과 Intel Mac용입니다. Mac 0.77은 기존 업데이트 기능으로 받을 수 있습니다. 더 오래된 버전에서는 0.77을 설치하고 한 번 연 뒤 0.78을 설치하세요. 이후 버전은 Mac 설치물로 직접 설치해야 합니다. 0.78에서는 원격·모바일 연결을 사용할 수 없습니다. Windows x64 베타는 0.70.0을 유지합니다.
+
+[Release and downloads / 릴리스 및 다운로드](https://github.com/swimit-io/howse/releases/tag/v0.78.0)
+
 ## 0.77.0 — 2026-12-11
 
 ## Changes
